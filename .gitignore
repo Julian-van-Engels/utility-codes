@@ -7,6 +7,10 @@ config/*
 *.env
 *.log
 
+# work and tmp dir
+work/
+outputs/
+
 # requests *.md files to be ignored, but not all markdown files
 requests/*
 
